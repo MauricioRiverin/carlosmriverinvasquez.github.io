@@ -1,0 +1,125 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    
+}
+
+header{
+    background-image: url(/assets/images/logo.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 250px;
+    width: auto;
+}
+
+h1{
+    position: relative;
+    top: 40px;
+}
+
+nav{
+    position: relative;
+    top: 60px;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    color: #fff;
+}
+
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    
+    
+}
+
+a{
+    text-decoration: none;
+    color: lightcyan;
+}
+
+img{
+    height: 300px;
+    width: 250px;
+}
+
+
+.pe{
+    background-color: aquamarine;
+    width: auto;
+    height: 300px;
+    margin: 15px;
+}
+
+.pe{
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+}
+
+.pe>p{
+    color: #000;
+    display: flex;
+    text-align: center;
+    margin: 70px;
+    
+}
+
+.kt{
+    background-color: darkslateblue;
+    width: auto;
+    height: 300px;
+    margin: 15px;
+}
+
+.kt{
+    display: flex;
+}
+
+.kt>p{
+    color: #fff;
+    margin: 80px;
+    
+}
+
+p{
+    display: flex;
+    text-align: center;
+}
+
+
+footer{
+    background-color: aquamarine;
+    height: 200px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    justify-content: space-evenly;
+
+    font-family: Roboto Slab;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 22px;
+
+    leading-trim: NONE;
+
+    line-height: 100%;
+
+    letter-spacing: 0%;
+
+    text-transform: capitalize;
+
+}
+
+
+.social{
+    
+}
